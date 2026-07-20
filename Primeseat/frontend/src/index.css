@@ -1,0 +1,75 @@
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #09090b; /* Restored blackish background */
+  background-image: 
+    radial-gradient(at 50% 0%, rgba(139, 92, 246, 0.2) 0, transparent 55%), /* Unforgettable premium purplish top glow */
+    radial-gradient(at 50% 50%, rgba(99, 102, 241, 0.05) 0, transparent 50%);
+  background-attachment: fixed;
+  color: #f4f4f5; /* zinc-100 */
+}
+
+/* Global Glassmorphic Card Styling for div and section containers */
+div.bg-zinc-900,
+div.bg-zinc-900\/60,
+div.bg-zinc-950,
+div.bg-zinc-950\/60,
+div.bg-zinc-950\/80,
+section.bg-zinc-900,
+section.bg-zinc-950 {
+  background-color: rgba(15, 11, 28, 0.45) !important; /* Premium dark violet glass tint */
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Hover border adjustments for glass cards */
+.hover\:border-zinc-700\/80:hover,
+.hover\:border-zinc-700:hover,
+.hover\:border-zinc-800:hover {
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Custom dark scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a; /* zinc-800 */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46; /* zinc-700 */
+}
+
+h1:not(.font-sans), h2:not(.font-sans), h3:not(.font-sans), 
+h4:not(.font-sans), h5:not(.font-sans), h6:not(.font-sans) {
+  font-family: 'Anton', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.04em !important;
+  line-height: 1.2 !important;
+}
+
+.font-logo {
+  font-family: 'Denk One', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-weight: 400 !important;
+}
+
